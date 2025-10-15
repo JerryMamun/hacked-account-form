@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>হ্যাকড ফেসবুক ও গুগল অ্যাকাউন্ট রিকভারি সহায়তা</title>
+  <style>
+    :root{--bg:#0f172a;--card:#111827;--ink:#e5e7eb;--muted:#9ca3af;--accent:#22c55e;--danger:#ef4444;--ring:#38bdf8}
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#0b1022, #0f172a 40%);font-family:ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; color:var(--ink)}
+    .wrap{max-width:980px;margin:40px auto;padding:24px}
+    .card{background:rgba(17,24,39,.85);backdrop-filter: blur(8px); border:1px solid rgba(255,255,255,.06); border-radius:20px; padding:28px; box-shadow:0 10px 30px rgba(0,0,0,.35)}
+    h1{margin:0 0 16px;font-size:28px}
+    p{margin:12px 0; line-height:1.5; color:var(--ink)}
+    fieldset{border:1px solid rgba(255,255,255,.08); border-radius:16px; padding:16px; margin:14px 0}
+    legend{padding:0 8px; color:#cbd5e1; font-weight:600}
+    label{display:block; font-size:14px; color:#cbd5e1; margin:12px 0 6px}
+    input, select, textarea{width:100%; padding:12px 14px; background:#0b1220; color:var(--ink); border:1px solid rgba(255,255,255,.08); border-radius:12px; outline:none}
+    input:focus, select:focus, textarea:focus{border-color:var(--ring); box-shadow:0 0 0 3px rgba(56,189,248,.25)}
+    .grid2{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+    .grid3{display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px}
+    .dangerbox{border:1px solid rgba(239,68,68,.5); background:rgba(239,68,68,.08); padding:10px 12px; border-radius:12px; color:#fecaca; font-size:13px}
+    .successbox{border:1px solid rgba(34,197,94,.4); background:rgba(34,197,94,.08); padding:10px 12px; border-radius:12px; color:#bbf7d0; font-size:13px}
+    .btns{display:flex; gap:10px; margin-top:18px; flex-wrap:wrap}
+    button{padding:12px 16px; border:0; border-radius:12px; cursor:pointer; font-weight:600}
+    .primary{background:var(--accent); color:#052e16}
+    .ghost{background:transparent; color:var(--ink); border:1px solid rgba(255,255,255,.15)}
+    .footer{margin-top:18px; font-size:12px; color:var(--muted)}
+    .divider{height:1px; background:rgba(255,255,255,.08); margin:16px 0}
+    .banner img{width:100%; border-radius:16px; margin-bottom:16px;}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <!-- ব্যানার -->
+      <div class="banner">
+        <a href="https://freeimage.host/i/FtOtUYl"><img src="https://iili.io/FtOtUYl.md.png" alt="সাইবার নিরাপত্তা ব্যানার" border="0"></a>
+      </div>
+
+      <h1>🔐 হ্যাকড ফেসবুক ও গুগল অ্যাকাউন্ট রিকভারি সহায়তা</h1>
+      <p>আপনার ফেসবুক বা গুগল (Gmail) অ্যাকাউন্ট হ্যাক হলে আতঙ্কিত হবেন না—আমরা আছি আপনার পাশে। আমাদের হ্যাকড অ্যাকাউন্ট রিকভারি সহায়তা সেবার মাধ্যমে আপনি অনলাইনে নিরাপদ অথরাইজেশন ফর্ম পূরণ করে আমাদেরকে আপনার হয়ে সংশ্লিষ্ট প্ল্যাটফর্ম (Meta/Google)-এর সাথে যোগাযোগের অনুমতি দিতে পারবেন।</p>
+      <p>আমরা কেবল প্রয়োজনীয় যাচাইকৃত তথ্য (যেমন অ্যাকাউন্ট URL/ইমেল, হ্যাকের তারিখ, প্রমাণপত্রের ভিউ-অনলি লিংক) ব্যবহার করি—পাসওয়ার্ড, OTP, রিকভারি কোড কখনোই চাই না।</p>
+
+      <div class="dangerbox">⚠️ সতর্কতা: আমরা <b>কখনোই</b> আপনার পাসওয়ার্ড, OTP, 2FA কোড বা রিকভারি কোড চাইব না।</div>
+
+      <!-- ফর্ম -->
+      <form action="/api/send-email" method="POST">
+
+        <!-- ১) আবেদনকারীর তথ্য -->
+        <fieldset>
+          <legend>১) আবেদনকারীর তথ্য</legend>
+          <div class="grid2">
+            <div><label>পুরো নাম *</label><input name="full_name" required placeholder="আপনার নাম" /></div>
+            <div><label>জাতীয় পরিচয়পত্র/পাসপোর্ট নম্বর (শেষ ৪ ডিজিট)</label><input name="nid_last4" maxlength="4" placeholder="উদা: 1234" /></div>
+          </div>
+          <div class="grid3">
+            <div><label>যোগাযোগ নম্বর (WhatsApp/Signal) *</label><input name="phone" required placeholder="01XXXXXXXXX" /></div>
+            <div><label>বিকল্প ইমেইল *</label><input name="alt_email" type="email" required placeholder="you@example.com" /></div>
+            <div><label>বর্তমান ঠিকানা</label><input name="address" placeholder="জেলা/থানা/এরিয়া" /></div>
+          </div>
+        </fieldset>
+
+        <!-- ২) হ্যাক হওয়া অ্যাকাউন্টের তথ্য -->
+        <fieldset>
+          <legend>২) হ্যাক হওয়া অ্যাকাউন্টের তথ্য</legend>
+          <div class="grid2">
+            <div>
+              <label>প্ল্যাটফর্ম *</label>
+              <select name="platform" required>
+                <option value="">একটি বেছে নিন</option>
+                <option>Facebook</option>
+                <option>Gmail / Google Account</option>
+                <option>দু’টোই</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div><label>অ্যাকাউন্ট ইউজারনেম/ইমেইল *</label><input name="account_id" required placeholder="উদা: email@gmail.com" /></div>
+          </div>
+          <label>প্রোফাইল/চ্যানেলের লিংক</label>
+          <input name="profile_url" placeholder="https://facebook.com/..." />
+          <div class="grid3">
+            <div><label>শেষ সফল লগইন</label><input type="date" name="last_ok" /></div>
+            <div><label>হ্যাকের আনুমানিক তারিখ *</label><input type="date" name="hack_date" required /></div>
+            <div>
+              <label>২-ধাপ যাচাই (2FA) অবস্থা</label>
+              <select name="twofa">
+                <option>সক্রিয় ছিল</option>
+                <option>সক্রিয় ছিল না</option>
+                <option>নিশ্চিত নই</option>
+              </select>
+            </div>
+          </div>
+          <label>সন্দেহজনক অ্যাক্টিভিটি</label>
+          <textarea name="suspicious" rows="3" placeholder="অচেনা লগইন, ইমেইল বদলানো ইত্যাদি"></textarea>
+          <label>প্রমাণপত্র (স্ক্রিনশট/লিংক)</label>
+          <textarea name="evidence" rows="2" placeholder="ড্রাইভ লিংক বা বিবরণ"></textarea>
+        </fieldset>
+
+        <!-- ৩) মালিকানা যাচাই -->
+        <fieldset>
+          <legend>৩) মালিকানা যাচাই</legend>
+          <div class="grid2">
+            <div><label>ফেসবুক: পূর্বের ইমেইল/ফোন</label><input name="fb_partial" placeholder="***@gmail.com / ***45" /></div>
+            <div><label>গুগল: রিকভারি ইমেইল/ফোন</label><input name="gg_partial" placeholder="***@yahoo.com / ***90" /></div>
+          </div>
+          <div class="grid2">
+            <div><label>আইডি কার্ড লিংক (ভিউ অনলি)</label><input name="id_link" type="url" placeholder="গুগল ড্রাইভ লিংক" /></div>
+            <div><label>সেলফি + আইডি লিংক</label><input name="selfie_link" type="url" placeholder="ভিউ অনলি লিংক" /></div>
+          </div>
+        </fieldset>
+
+        <!-- ৪) পূর্বের চেষ্টা -->
+        <fieldset>
+          <legend>৪) পূর্বের চেষ্টা ও প্রয়োজন</legend>
+          <label>আগের চেষ্টাগুলো</label>
+          <textarea name="attempts" rows="2" placeholder="Meta/Google ফর্ম, রিপোর্ট আইডি ইত্যাদি"></textarea>
+          <div class="grid3">
+            <div>
+              <label>জরুরিতা</label>
+              <select name="urgency">
+                <option>সাধারণ</option>
+                <option>মাঝারি</option>
+                <option>খুব জরুরি</option>
+              </select>
+            </div>
+            <div>
+              <label>যোগাযোগ মাধ্যম</label>
+              <select name="contact_pref">
+                <option>ফোন</option>
+                <option>ইমেইল</option>
+                <option>WhatsApp</option>
+                <option>Signal</option>
+              </select>
+            </div>
+            <div><label>যোগাযোগের সময়</label><input name="contact_time" placeholder="রাত ৮–১০টা" /></div>
+          </div>
+        </fieldset>
+
+        <!-- ৫) সম্মতি -->
+        <fieldset>
+          <legend>৫) অথরাইজেশন ও সম্মতি</legend>
+          <div style="margin:8px 0"><input type="checkbox" id="auth1" required><label for="auth1">আমি অ্যাকাউন্টটির মালিক এবং আপনাকে রিকভারি প্রসেস শুরু করতে অনুমতি দিচ্ছি।</label></div>
+          <div style="margin:8px 0"><input type="checkbox" id="auth2" required><label for="auth2">আমি সম্মত যে কেবল প্রয়োজনীয় তথ্য ব্যবহার হবে; পাসওয়ার্ড/OTP চাওয়া হবে না।</label></div>
+          <div style="margin:8px 0"><input type="checkbox" id="auth3" required><label for="auth3">সফলতা প্ল্যাটফর্মের উপর নির্ভরশীল; গ্যারান্টি নেই।</label></div>
+          <div class="grid2">
+            <div><label>ই-স্বাক্ষর *</label><input name="esig" required placeholder="আপনার নাম" /></div>
+            <div><label>তারিখ *</label><input name="sig_date" type="date" required /></div>
+          </div>
+        </fieldset>
+
+        <!-- ৬) প্রাইভেসি -->
+        <fieldset>
+          <legend>৬) প্রাইভেসি নোটিস</legend>
+          <div class="successbox">আপনার ডাটা কেবল যাচাই ও রিকভারি প্রসেসে ব্যবহৃত হবে। কেস ক্লোজের ৩০ দিনের মধ্যে মুছে ফেলা হবে।</div>
+        </fieldset>
+
+        <!-- বাটন -->
+        <div class="btns">
+          <button type="submit" class="primary">ফর্ম সাবমিট</button>
+          <button type="reset" class="ghost">রিসেট</button>
+        </div>
+        <div class="divider"></div>
+        <div style="font-size:12px; color:var(--muted)">টিপস: অফিসিয়াল রিকভারি লিংকগুলোও চেষ্টা করুন। OTP চাইলে সরাসরি রিপোর্ট করুন।</div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
